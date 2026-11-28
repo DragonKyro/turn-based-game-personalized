@@ -1,0 +1,15 @@
+node_modules
+dist
+.vite
+.firebase
+coverage
+*.log
+.DS_Store
+.env
+.claude/settings.local.json
+
+# Local dev secrets — must NEVER be committed.
+secrets.local.json
+
+# Local screenshots and smoke-test output (npm run shoot / smoke)
+playtests/
